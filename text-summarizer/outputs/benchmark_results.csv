@@ -1,0 +1,7 @@
+article,method,compression_ratio,rouge1_f1,time_seconds,summary_word_count
+AI in Industry,TextRank,0.62,0.344,0.0614,46
+AI in Industry,Frequency-based,0.62,0.344,0.0017,46
+Climate Change Impact,TextRank,0.573,0.235,0.0041,53
+Climate Change Impact,Frequency-based,0.573,0.235,0.0014,53
+Remote Work Trends,TextRank,0.54,0.267,0.0038,58
+Remote Work Trends,Frequency-based,0.413,0.295,0.0013,74
